@@ -1,0 +1,6 @@
+{
+  "name": "Briefcase",
+  "description": "An educational product visualization platform that transforms ingredient labels into an immersive, visually satisfying briefcase opening experience.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

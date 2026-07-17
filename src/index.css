@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-boho: #FAF6F0;
+  --color-walnut: #4A3525;
+  --color-camel: #C59B6D;
+  --color-blackbean: #1F1610;
+  --color-black: #000000;
+  --color-white: #ffffff;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: #FAF6F0; /* var(--color-boho) */
+  color: #1F1610; /* var(--color-blackbean) */
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom transitions and animations */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 35s linear infinite;
+}
+
+/* Luxurious leather-craft-style storage container shadows */
+.premium-shadow {
+  box-shadow: 0 10px 30px -10px rgba(74, 53, 37, 0.08), 0 1px 3px rgba(74, 53, 37, 0.04);
+}
+
+.premium-shadow-lg {
+  box-shadow: 0 20px 40px -15px rgba(31, 22, 16, 0.12), 0 1px 5px rgba(31, 22, 16, 0.05);
+}
+
+
